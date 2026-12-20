@@ -6,6 +6,10 @@ A Windows text viewer and encoding converter with automatic encoding detection a
 Beginning 旨在解决不同文本编码导致的乱码问题，
 尤其适用于中文、日文文本的阅读与转换。
 
+[下载 Beginning v1.0.0（Windows x64）](https://github.com/yukaiwen109107/Beginning/releases/download/v1.0.0/Beginning.exe)
+
+<img width="300" height="500" alt="image" src="https://github.com/user-attachments/assets/5ca20347-c859-4fd1-af5f-0b874b6fe42e" />
+
 ## 功能特点
 
 - 自动检测文本编码
